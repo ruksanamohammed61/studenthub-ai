@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hackathon Registration</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">StudentHub AI</div>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="dashboard.html">Dashboard</a>
+    <a href="hackathons.html">Hackathons</a>
+</nav>
+
+<section class="features">
+
+    <div class="card">
+
+        <h1>Hackathon Registration</h1>
+
+        <p>Join and showcase your skills 🚀</p>
+
+        <p style="color:#38bdf8;font-weight:bold;">
+            Everyone can register and participate 🎉
+        </p>
+
+        <input type="text" placeholder="Full Name">
+
+        <input type="email" placeholder="Email">
+
+        <input type="text" placeholder="College Name">
+
+        <select>
+            <option>Select Hackathon</option>
+            <option>Web Development Hackathon</option>
+            <option>Cloud Computing Challenge</option>
+            <option>AI Innovation Challenge</option>
+        </select>
+
+        <button onclick="showSuccess()">
+            Register Now
+        </button>
+
+        <p id="msg" style="color:lightgreen;margin-top:10px;"></p>
+
+    </div>
+
+</section>
+
+<script>
+function showSuccess(){
+    document.getElementById("msg").innerText =
+    "Registration Successful 🎉 Everyone is welcome!";
+}
+</script>
+
+</body>
+</html>

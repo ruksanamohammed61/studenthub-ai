@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Resume Analyzer - StudentHub AI</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">StudentHub AI</div>
+</header>
+
+<section class="features">
+
+<h2 class="section-title">Resume Analyzer</h2>
+
+<div class="card">
+
+<h3>Upload Your Resume</h3>
+<br>
+
+<input type="file">
+
+<br><br>
+
+<button onclick="analyzeResume()"
+style="padding:12px 25px;background:#38bdf8;border:none;border-radius:10px;font-weight:bold;">
+Analyze Resume
+</button>
+
+<br><br>
+
+<div id="resumeResult"></div>
+
+</div>
+
+</section>
+
+<script>
+function analyzeResume(){
+
+document.getElementById("resumeResult").innerHTML = `
+
+<h3>Resume Score: 82/100</h3>
+
+<div style="background:#ddd;height:20px;border-radius:10px;">
+<div style="background:green;width:82%;height:20px;border-radius:10px;"></div>
+</div>
+
+}
+</script>
+
+</body>
+</html>

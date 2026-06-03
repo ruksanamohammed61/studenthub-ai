@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Register - StudentHub AI</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">StudentHub AI</div>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="login.html">Login</a>
+    <a href="register.html">Register</a>
+</nav>
+
+<section class="features">
+
+<div class="card" style="max-width:400px;margin:auto;">
+
+<h2>Create Account</h2>
+
+<input type="text" id="name" placeholder="Full Name">
+<input type="email" id="email" placeholder="Email">
+<input type="password" id="password" placeholder="Password">
+
+<button onclick="registerUser()">Register</button>
+
+<p id="msg" style="margin-top:10px;"></p>
+
+</div>
+
+</section>
+
+<script>
+function registerUser(){
+
+    let name = document.getElementById("name").value;
+    let email = document.getElementById("email").value;
+    let password = document.getElementById("password").value;
+
+    if(name && email && password){
+
+        document.getElementById("msg").innerHTML =
+        "Registration Successful 🎉 Welcome " + name;
+
+        setTimeout(()=>{
+            window.location.href="login.html";
+        },1500);
+
+    } else {
+        document.getElementById("msg").innerHTML =
+        "Please fill all fields!";
+    }
+}
+</script>
+
+</body>
+</html>

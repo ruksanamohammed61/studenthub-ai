@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Login - StudentHub AI</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">StudentHub AI</div>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="register.html">Register</a>
+</nav>
+
+<section class="features">
+
+<div class="card" style="max-width:400px;margin:auto;">
+
+<h2>Welcome Back 👋</h2>
+
+<p>Login to continue your journey</p>
+
+<input type="email" id="email" placeholder="Enter Email">
+
+<input type="password" id="password" placeholder="Enter Password">
+
+<button onclick="loginUser()">
+Login
+</button>
+
+<p id="msg" style="margin-top:10px;"></p>
+
+</div>
+
+</section>
+
+<script>
+function loginUser(){
+
+    let email = document.getElementById("email").value;
+    let pass = document.getElementById("password").value;
+
+    if(email && pass){
+
+        document.getElementById("msg").innerHTML =
+        "Login Successful 🚀 Redirecting...";
+
+        setTimeout(()=>{
+            window.location.href="dashboard.html";
+        },1500);
+
+    } else {
+        document.getElementById("msg").innerHTML =
+        "Please enter email & password!";
+    }
+}
+</script>
+
+</body>
+</html>

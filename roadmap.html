@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Roadmap Generator</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">StudentHub AI</div>
+</header>
+
+<section class="features">
+
+<h2 class="section-title">AI Career Roadmap Generator</h2>
+
+<div class="card">
+
+<label>Select Career Path</label>
+<br><br>
+
+<select id="career"
+style="width:100%;padding:12px;border-radius:10px;">
+    <option>Frontend Developer</option>
+    <option>Backend Developer</option>
+    <option>Full Stack Developer</option>
+    <option>Data Science</option>
+    <option>Artificial Intelligence</option>
+</select>
+
+<br><br>
+
+<button onclick="generateRoadmap()"
+style="padding:12px 25px;background:#38bdf8;border:none;border-radius:10px;font-weight:bold;">
+Generate Roadmap
+</button>
+
+<br><br>
+
+<div id="result"></div>
+
+</div>
+
+</section>
+
+<script>
+function generateRoadmap(){
+
+let career =
+document.getElementById("career").value;
+
+let roadmap = "";
+
+if(career==="Frontend Developer"){
+roadmap =
+"HTML → CSS → JavaScript → React → Projects → Internship";
+}
+else if(career==="Backend Developer"){
+roadmap =
+"Python → Node.js → Database → APIs → Projects";
+}
+else if(career==="Full Stack Developer"){
+roadmap =
+"Frontend → Backend → Database → Full Projects";
+}
+else if(career==="Data Science"){
+roadmap =
+"Python → Pandas → NumPy → Machine Learning";
+}
+else{
+roadmap =
+"Python → ML → Deep Learning → AI Projects";
+}
+
+document.getElementById("result").innerHTML =
+"<h3>"+roadmap+"</h3>";
+}
+</script>
+
+</body>
+</html>
